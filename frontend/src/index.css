@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0b1120;
+    color: #f1f5f9;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1120;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Surface helpers - solid, crisp, high-contrast */
+.glass-panel {
+  background-color: #111827;
+  border: 1px solid #1f2937;
+}
+
+.glass-panel-light {
+  background-color: #162032;
+  border: 1px solid #263349;
+}
+
+.glass-card-active {
+  background-color: rgba(14, 165, 233, 0.12);
+  border-color: #0ea5e9;
+}
